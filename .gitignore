@@ -1,0 +1,20 @@
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+
+# Auto-cloned at runtime by extractor.sh
+repo/tools/oppo_ozip_decrypt/
+
+# Runtime temp
+run_extract_tmp.sh
+run_check_tmp.sh
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db

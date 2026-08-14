@@ -1,0 +1,9 @@
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.bat text eol=crlf
+*.txt text
+
+# Prebuilt Linux binaries under tools/ must stay binary
+repo/tools/** -text
+repo/tools/bin/** -text
